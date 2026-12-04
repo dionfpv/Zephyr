@@ -1,27 +1,27 @@
 # Zephyr
 
-Zephyr is a 5-inch freestyle FPV frame built around four 5.5 mm carbon arms. At the nose, two one-piece carbon side plates form a cage around the FPV camera. Each side plate has a claw-print cutout above the arm clamp, where the full outline is visible from the side.
+I wanted a freestyle frame that packed the motors as close together as I could get them and kept the arms stiff at the roots. I designed Zephyr around **4.9-inch props only** and ended up with a **200 mm wheelbase** (200.66 mm between opposite motor centres in CAD).
 
-![Zephyr frame from the front quarter, showing the camera cage and the four arms](images/front-quarter.png)
+![Zephyr seen from above the nose, with the camera cage in the foreground](images/front-quarter.png)
 
-## Frame layout
+## Why 4.9 inches?
 
-The arms sit between a 3 mm bottom plate and a 2.5 mm clamp. The rounded shoulders on both plates follow the arm roots. The top plate is 2 mm thick, and the camera cage has 20 mm between its 3 mm side plates. In the views below, the arms are violet, the bottom plate is green, the clamp is blue, and the top plate is yellow.
+The motor centres are 155.8 mm apart across the frame and 126.46 mm apart front to back. That second dimension sets the prop limit. A 4.9-inch prop sweeps a 124.46 mm circle, leaving **2.0 mm between the front and rear prop discs** on each side. With 5-inch props, those circles would overlap by 0.54 mm. The outlines below show the nominal swept area in CAD.
 
-| Top | Underside |
+![Overhead view of Zephyr with four 4.9-inch prop discs and the 2 mm gap marked on the right](images/prop-clearance.png)
+
+## Where I put the carbon
+
+I kept the arms **5.5 mm thick** and made the bottom plate and clamp follow the shoulders of each arm. The roots sit between a 3 mm bottom plate and a 2.5 mm clamp. That gives the plates a broad contact area where the arms meet the frame. The left view shows the clamp with the upper deck and camera cage hidden. The right view shows the assembled frame from underneath.
+
+| Arm roots from above | From below and behind |
 | --- | --- |
-| ![Top view with the nose up and the yellow top plate in place](images/top.png) | ![Underside with the nose up, showing the green bottom plate and blue washers](images/underside.png) |
+| ![Exposed arm clamp and all four roots](images/arm-clamp.png) | ![Oblique underside view showing the bottom plate and arm fasteners](images/underside.png) |
 
-### Rear three-quarter view
+At the nose, I used two one-piece 3 mm carbon side plates with 20 mm between them for the FPV camera. Each plate wraps around the front of the camera and locks into the frame plates. I placed the claw-print cutout high enough to see the whole mark above the arm.
 
-![Rear three-quarter view showing the rear standoffs and the space between the plates](images/rear-quarter.png)
+![Head-on view looking between the two camera side plates](images/head-on.png)
 
-### Side profile
+![Close side view of the one-piece camera cage and claw cutout](images/cheek.png)
 
-![Side view of the assembled frame showing the camera cage and deck heights](images/side.png)
-
-### Camera cage
-
-![Close side view of the orange camera side plate with the claw-print cutout visible between the top plate and arm clamp](images/cheek.png)
-
-CAD and fabrication files will follow after the frame checks are complete.
+I’ll publish the CAD and fabrication files once the frame checks are complete.
