@@ -1,6 +1,8 @@
 ![Zephyr in its frame colours, assembled with the 25° GoPro HERO11 Black Mini mount](images/zephyr.png)
 
-**I wanted a compact, stiff freestyle frame that could carry a GoPro HERO11 Black Mini.** I started with the propellers. With 4.9-inch props, I could bring the front and rear motors close enough to leave just 2 mm between their swept circles. That set the length of the frame. The motors sit farther apart across the frame, giving Zephyr a nominal **200 mm wheelbase**.
+**I wanted a compact, stiff freestyle frame that could carry a GoPro HERO11 Black Mini.** I drew inspiration from Vega, Apex, LoFlo, Fracture, and Fusion when designing Zephyr.
+
+I started with the propellers. With 4.9-inch props, I could bring the front and rear motors close enough to leave just 2 mm between their swept circles. That set the length of the frame. The motors sit farther apart across the frame, giving Zephyr a nominal **200 mm wheelbase**.
 
 The part I wanted to keep particularly stiff was the joint at the root of each arm. I kept the arms 5.5 mm thick, widened them at the roots and shaped the bottom plate and clamp to follow those shoulders. At the nose, two one-piece carbon side plates lock into the decks and wrap around the FPV camera. The GoPro mount picks up the upper crossbar and the existing top-deck screws. I cut the claw mark high in each side plate so the whole print stays visible above the arm.
 
