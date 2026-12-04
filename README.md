@@ -6,13 +6,20 @@ The part I wanted to keep particularly stiff was the joint at the root of each a
 
 ## The frame
 
-| Front three-quarter | Low rear three-quarter |
-| --- | --- |
-| ![Bare Zephyr from above the nose](images/front-quarter.png) | ![Bare Zephyr from behind at deck height](images/rear.png) |
-| **Directly overhead** | **Underside** |
-| ![Overhead view of the bare frame and four motor pads](images/top.png) | ![Underside showing the bottom plate and arm fasteners](images/underside.png) |
-| **Head-on** | **Camera cage detail** |
-| ![Front view between the two side plates](images/head-on.png) | ![Side view of the claw cutout and the front crossbars](images/cheek.png) |
+<table>
+  <tr>
+    <td width="50%"><img src="images/front-quarter.png" alt="Bare Zephyr from above the nose"></td>
+    <td width="50%"><img src="images/rear.png" alt="Bare Zephyr from behind at deck height"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="images/top.png" alt="Overhead view of the bare frame and four motor pads"></td>
+    <td width="50%"><img src="images/underside.png" alt="Underside showing the bottom plate and arm fasteners"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="images/head-on.png" alt="Front view between the two side plates"></td>
+    <td width="50%"><img src="images/cheek.png" alt="Side view of the claw cutout and the front crossbars"></td>
+  </tr>
+</table>
 
 ## Technical specifications
 
