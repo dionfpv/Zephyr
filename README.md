@@ -1,27 +1,44 @@
-# Zephyr
+![Zephyr in its frame colours, assembled with the 25° GoPro HERO11 Black Mini mount](images/zephyr.png)
 
-I wanted a freestyle frame that packed the motors as close together as I could get them and kept the arms stiff at the roots. I designed Zephyr around **4.9-inch props only** and ended up with a **200 mm wheelbase** (200.66 mm between opposite motor centres in CAD).
+**I wanted a compact, stiff freestyle frame that could carry a GoPro HERO11 Black Mini.** I started with the propellers. With 4.9-inch props, I could bring the front and rear motors close enough to leave just 2 mm between their swept circles. That set the length of the frame. The motors sit farther apart across the frame, giving Zephyr a nominal **200 mm wheelbase**.
 
-![Zephyr seen from above the nose, with the camera cage in the foreground](images/front-quarter.png)
+The part I wanted to keep particularly stiff was the joint at the root of each arm. I kept the arms 5.5 mm thick, widened them at the roots and shaped the bottom plate and clamp to follow those shoulders. At the nose, two one-piece carbon side plates lock into the decks and wrap around the FPV camera. The GoPro mount picks up the upper crossbar and the existing top-deck screws. I cut the claw mark high in each side plate so the whole print stays visible above the arm.
 
-## Why 4.9 inches?
+## The frame
 
-The motor centres are 155.8 mm apart across the frame and 126.46 mm apart front to back. That second dimension sets the prop limit. A 4.9-inch prop sweeps a 124.46 mm circle, leaving **2.0 mm between the front and rear prop discs** on each side. With 5-inch props, those circles would overlap by 0.54 mm. The outlines below show the nominal swept area in CAD.
-
-![Overhead view of Zephyr with four 4.9-inch prop discs and the 2 mm gap marked on the right](images/prop-clearance.png)
-
-## Where I put the carbon
-
-I kept the arms **5.5 mm thick** and made the bottom plate and clamp follow the shoulders of each arm. The roots sit between a 3 mm bottom plate and a 2.5 mm clamp. That gives the plates a broad contact area where the arms meet the frame. The left view shows the clamp with the upper deck and camera cage hidden. The right view shows the assembled frame from underneath.
-
-| Arm roots from above | From below and behind |
+| Front three-quarter | Low rear three-quarter |
 | --- | --- |
-| ![Exposed arm clamp and all four roots](images/arm-clamp.png) | ![Oblique underside view showing the bottom plate and arm fasteners](images/underside.png) |
+| ![Bare Zephyr from above the nose](images/front-quarter.png) | ![Bare Zephyr from behind at deck height](images/rear.png) |
+| **Directly overhead** | **Underside** |
+| ![Overhead view of the bare frame and four motor pads](images/top.png) | ![Underside showing the bottom plate and arm fasteners](images/underside.png) |
+| **Head-on** | **Camera cage detail** |
+| ![Front view between the two side plates](images/head-on.png) | ![Side view of the claw cutout and the front crossbars](images/cheek.png) |
 
-At the nose, I used two one-piece 3 mm carbon side plates with 20 mm between them for the FPV camera. Each plate wraps around the front of the camera and locks into the frame plates. I placed the claw-print cutout high enough to see the whole mark above the arm.
+## Technical specifications
 
-![Head-on view looking between the two camera side plates](images/head-on.png)
+Dimensions are from the current CAD assembly. Plate sizes are length × maximum width × thickness.
 
-![Close side view of the one-piece camera cage and claw cutout](images/cheek.png)
+| Component | Specification | Detail |
+| --- | --- | --- |
+| Wheelbase | **200 mm nominal** | 200.66 mm between opposite motor centres |
+| Motor spacing | 155.80 mm across × 126.46 mm front to rear | Centre to centre |
+| Propellers | **4.9 inches only** | 124.46 mm swept diameter and 2.00 mm nominal tip clearance front to rear. Five-inch discs overlap by 0.54 mm. |
+| Frame envelope | 158.1 × 192.8 × 45.0 mm | Length × width × height, with frame hardware |
+| Arms | 4 × 5.5 mm thick | Approx. 13.7 g of carbon per arm |
+| Motor mounting | 4 × Ø3.4 mm through-holes per arm | Current CAD has 11.31 mm between adjacent centres and 16.00 mm across the diagonal. |
+| Bottom plate | 140.9 × 61.4 × 3.0 mm | Approx. 22.0 g |
+| Arm clamp | 71.4 × 61.4 × 2.5 mm | Approx. 9.9 g |
+| Top plate | 122.3 × 45.5 × 2.0 mm | Approx. 10.3 g |
+| FPV camera cage | 20 mm clear width between 3.0 mm carbon side plates | Each plate is 50.9 mm long × 43.4 mm high, approx. 5.0 g |
+| Standoffs | 4 × 22 mm at the arm clamp, 2 × 30 mm at the rear | Ø6 mm, M3. Two 20 mm transverse standoffs join the camera side plates. |
+| Flight stack | 30.5 × 30.5 mm, M3 | Four mounting points |
+| Rear video transmitter | 20 × 20 mm and 25.5 × 25.5 mm, M2 | Two sets of round Ø2.2 mm holes in the bottom plate |
+| Action camera mount | GoPro HERO11 Black Mini, fixed 25° | Overall frame height with the empty mount is 110.6 mm. |
+| Carbon parts | **107.2 g estimated** | Four arms, three frame plates and two camera side plates |
+| Assembled frame | **153.3 g estimated** | Carbon and frame hardware, including stack fasteners. Motor screws, printed mount and electronics excluded. |
+| Frame with motor screws | **165.1 g estimated** | Adds the sixteen M3 × 8 motor screws shown in the gallery |
+| Optional GoPro mount | 36.1 cm³ model volume | Approx. 43.3 g at solid TPU density (1.20 g/cm³). Printed weight depends on walls and infill. |
 
-I’ll publish the CAD and fabrication files once the frame checks are complete.
+Frame weights are calculated from CAD volume using 1.55 g/cm³ for the carbon laminate, 2.70 g/cm³ for aluminium and 7.85 g/cm³ for steel. I’ll publish the CAD and fabrication files after the frame checks are complete.
+
+The HERO11 Mini mount in the cover is adapted from pokey_fpv’s Apex design. I changed the mounting foot and rear screw seats to fit Zephyr. [Original mount](https://www.thingiverse.com/thing:5623634) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
